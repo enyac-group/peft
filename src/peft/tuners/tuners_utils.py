@@ -121,7 +121,8 @@ def _check_lora_target_modules_mamba(peft_config: PeftConfig, model: nn.Module, 
     """
 
     lora_like_types = {"LORA", "ADALORA", "XLORA", "RANDLORA"}
-    incompatible_modules = {"out_proj", "conv1d"}
+    # incompatible_modules = {"out_proj", "conv1d"}
+    incompatible_modules = {"conv1d"}
     mamba_model_types = {"falcon_h1", "mamba", "mamba2", "falcon_mamba"}
 
     if (
